@@ -1,0 +1,5 @@
+raw/papers/pdfs/
+raw/**/*.pdf
+*.pdf
+
+.DS_Store
